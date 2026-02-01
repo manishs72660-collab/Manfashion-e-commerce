@@ -158,8 +158,12 @@ obj.forEach((value)=>{
 
 displaycard(products);
 const frontpage=document.getElementById("frontpage");
+
+
 const all=document.getElementById("all");
+
 const topwear=document.getElementById("topwear");
+
 const bottomwear=document.getElementById("bottomwear");
 const shoes=document.getElementById("shoes");
 const watch=document.getElementById("watch");
